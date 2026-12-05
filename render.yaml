@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: dng-character-ai
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start

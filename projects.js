@@ -1,0 +1,2 @@
+
+const $=id=>document.getElementById(id);function render(){const items=[['Personnage',localStorage.getItem('dngCharacterConfig')],['Ville',localStorage.getItem('dngCityConfig')]];$('projectList').innerHTML=items.map(([n,v])=>`<div class="project-item"><b>${n}</b><span>${v?'Fiche enregistrée sur cet appareil':'Aucune fiche enregistrée'}</span></div>`).join('');}render();$('clearProjects').onclick=()=>{localStorage.removeItem('dngCharacterConfig');localStorage.removeItem('dngCityConfig');render();};

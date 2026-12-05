@@ -1,0 +1,1 @@
+for(const id of ['signupForm','loginForm']){const f=document.getElementById(id);if(f)f.addEventListener('submit',e=>{e.preventDefault();document.getElementById('authMessage').textContent='Démonstration uniquement : configure un fournisseur d’authentification sécurisé pour créer de vrais comptes.';});}

@@ -1,0 +1,9 @@
+{
+  "name": "dng-character-ai",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Studio web de concepts de personnages et de villes pour Unity et Godot",
+  "main": "server/index.js",
+  "scripts": {"start": "node server/index.js"},
+  "dependencies": {"express": "^4.21.2"}
+}
